@@ -1,0 +1,20 @@
+{
+  "name": "wcag-a11y-poc",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test:a11y": "ts-node src/a11y-audit.ts",
+    "test": "npm run typecheck && npm run test:a11y"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@types/node": "^26.6.11",
+    "playwright": "^1.65.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
